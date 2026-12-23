@@ -198,7 +198,7 @@ h2 {
     color: #ffffff;
     display: block;
     margin: 12px auto;
-    background-image: url('/assets/btn-secondary.svg');
+    background-image: url('./assets/btn-secondary.svg');
     background-color: transparent;
     border: none;
     padding: 34px 43px;

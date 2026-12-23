@@ -5,6 +5,8 @@ Landing page com tema de Halloween, animação em CSS e layout responsivo.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 
+**[Acesse online](https://kauacarrijo.github.io/halloween-landing-page/)**
+
 ![Tela do projeto Halloween Landing Page](docs/preview.jpg)
 
 ## Destaques
@@ -22,8 +24,6 @@ cd halloween-landing-page
 ```
 
 Não há dependências para instalar: basta abrir o `index.html` no navegador.
-
-Para ver o contorno do botão "See All Ghost", use um servidor local (como a extensão Live Server do VS Code), pois essa imagem usa um caminho a partir da raiz do site.
 
 ## Sobre
 
